@@ -1,5 +1,7 @@
 # FindAIforWork — a curated directory of AI tools for productive work
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-brand-lc-findaiforwork-com-da93978c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-brand-lc-findaiforwork-com-da93978c)
+
 **[findaiforwork.com](https://findaiforwork.com)** · Find AI tools built for better work.
 
 FindAIforWork is an independent directory of AI software for productive work. Every listing is reviewed before it goes live, organized by the job it helps you do, and written to explain what the product actually does rather than what it claims. The directory is intentionally focused on useful AI software for research, writing, analysis, design, and operations — not a general software catalog.
